@@ -36,29 +36,34 @@ class AnchorOnPage {
                 this.anchorDay_8,
                 this.anchorDay_9,
                 this.anchorDay_10,
-                this.anchorDay_11)
+                this.anchorDay_11,
+                this.anchorDay_12,
+                this.anchorDay_13
+                )
             ];
 
         this.anchorDayNum = [
-            "ЦГБ",
-            "№1",
-            "№5",
-            "№8",
-            "№9",
-            "№11",
-            "№12",
-            "№15",
-            "№16",
-            "№18",
-            "№19",
-            "№30",
+            "16 / 12",
+            "18 / 12",
+            "20 / 12",
+            "21 / 12",
+            "22 / 12",
+            "23 / 12",
+            "24 / 12",
+            "25 / 12",
+            "27 / 12",
+            "28 / 12",
+            "29 / 12",
+            "04 / 01",
+            "05 / 01",
+            "06 / 01",
         ];
     }
 
     initAnchorBlock() {
         this.anchorDayBlock = document.createElement("ul");
         this.anchorDayBlock.className = "anchor-day-block";
-        this.anchorDayCount = 12;
+        this.anchorDayCount = 14;
 
         for (let i = 0; i < this.anchorDayCount; i++) {
             const anchorDayLink = document.createElement("li");
